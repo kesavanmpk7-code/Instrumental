@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MP3 Instrumental Creator</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">🎵 Instrumental Creator</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#studio">Music Studio</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>
+            Create Your
+            <span>Instrumental Music</span>
+        </h1>
+
+        <p>
+            Upload your favourite song and generate an instrumental
+            version while preserving its original musical arrangement.
+        </p>
+
+        <a href="#studio" class="btn-primary">
+            Start Creating 🎹
+        </a>
+
+    </div>
+
+</section>
+
+<section class="studio" id="studio">
+
+    <div class="studio-card">
+
+        <h2>🎼 AI Music Studio</h2>
+
+        <p>Upload your original MP3 song</p>
+
+        <div class="upload-area">
+
+            <div class="upload-icon">🎧</div>
+
+            <h3>Select Audio File</h3>
+
+            <p>MP3, WAV or FLAC</p>
+
+            <input
+                type="file"
+                id="audioFile"
+                accept=".mp3,.wav,.flac,audio/*"
+            >
+
+        </div>
+
+        <div class="file-info" id="fileInfo">
+            No file selected
+        </div>
+
+        <button id="processBtn" disabled>
+            Generate Instrumental
+        </button>
+
+        <div class="progress-container">
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <p id="status">
+                Waiting for audio upload
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="features" id="about">
+
+    <h2>Music Processing Features</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <span>🎹</span>
+            <h3>Keyboard & Piano</h3>
+            <p>Preserve original accompaniment where possible.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🥁</span>
+            <h3>Drums & Rhythm</h3>
+            <p>Retain original rhythm and percussion tracks.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🎸</span>
+            <h3>Bass & Guitar</h3>
+            <p>Separate available instrumental components.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🎻</span>
+            <h3>Strings & Other Instruments</h3>
+            <p>Download additional stems when supported by the AI engine.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="results" id="results" hidden>
+
+    <h2>🎵 Generated Instrumental</h2>
+
+    <div id="trackList"></div>
+
+</section>
+
+<footer>
+    <p>MP3 Instrumental Creator | AI Music Studio</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
